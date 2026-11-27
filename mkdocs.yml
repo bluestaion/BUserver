@@ -1,6 +1,6 @@
 site_name: 비유서버 위키
-site_description: 마인크래프트 RPG · 야생 · 마인팜 복합 서버 비유서버(buserver.mcv.kr) 공식 위키
-site_url: https://example.github.io/biyu-wiki/
+site_description: 마인크래프트 RPG 서버 비유서버(buserver.mcv.kr) 공식 위키
+site_url: https://bluestaion.github.io/BUserver/
 
 theme:
   name: material
