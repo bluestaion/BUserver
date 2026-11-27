@@ -1,27 +1,27 @@
-site_name: 비유서버 위키
-site_description: 마인크래프트 RPG 서버 비유서버(buserver.mcv.kr) 공식 위키
+site_name: 비유서버 위키 (BUserver)
+site_description: 마인크래프트 RPG · 야생 · 마인팜 복합 서버 비유서버(BUserver) 공식 위키
 site_url: https://bluestaion.github.io/BUserver/
 
 theme:
   name: material
   language: ko
+  logo: assets/logo.png
+  favicon: assets/logo.png
   font:
     text: Pretendard
     code: JetBrains Mono
-  icon:
-    logo: material/sword-cross
   palette:
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
-      primary: deep purple
-      accent: amber
+      primary: blue
+      accent: light blue
       toggle:
         icon: material/weather-sunny
         name: 라이트 모드로 전환
     - media: "(prefers-color-scheme: light)"
       scheme: default
-      primary: indigo
-      accent: amber
+      primary: blue
+      accent: light blue
       toggle:
         icon: material/weather-night
         name: 다크 모드로 전환
@@ -76,24 +76,24 @@ extra:
 nav:
   - 홈: index.md
   - 시작 가이드:
-      - 뉴비 필독 가이드: guide/newbie.md
+      - 뉴비 가이드: guide/newbie.md
       - 기초 시스템 · 스폰 · 섬: guide/basics.md
-      - 서버 규칙 및 제재: guide/rules.md
+      - 서버 규칙: guide/rules.md
       - 자주 묻는 질문 (FAQ): guide/faq.md
-  - 성장 & 스킬:
-      - 레벨별 성장 로드맵: growth/roadmap.md
-      - 마스터리 스킬 (6직업): growth/mastery.md
-      - 전투 공식 · 마법 부여 · 펫: growth/mechanics.md
+  - 스킬 & 성장:
+      - 마스터리 스킬: growth/mastery.md
+      - 마법 부여 · 펫: growth/mechanics.md
   - 장비 & 아이템:
       - 전설의 무기: equipment/legendary.md
-      - 신화 무기 · 일반 장비: equipment/weapons.md
-      - 젬스톤 도감: equipment/gemstone.md
-      - 부적 · 수정핵 · 유니크: equipment/items.md
+      - 신화 무기: equipment/mythic.md
+      - 보스 장비: equipment/boss.md
+      - 젬스톤: equipment/gemstone.md
+      - 부적: equipment/talisman.md
+      - 유니크 아이템: equipment/unique.md
   - 전투 콘텐츠:
-      - 극한의 나락 (1~30층): combat/limithell.md
-      - 던전 가이드: combat/dungeon.md
+      - 극한의 나락: combat/limithell.md
+      - 던전: combat/dungeon.md
       - 레이드 & 보스 토벌전: combat/raid.md
-      - 메인 퀘스트 목록: combat/quests.md
   - 생활 & 경제:
-      - 채광 · 농사 · 낚시 · 마법 양조: economy/life.md
+      - 생활 콘텐츠: economy/life.md
       - 재화 · 경매장 · 수리 · 추천: economy/market.md
