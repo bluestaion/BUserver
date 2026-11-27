@@ -1,24 +1,102 @@
-site_name: 비유서버
+site_name: 비유서버 위키
+site_description: 마인크래프트 RPG · 야생 · 마인팜 복합 서버 비유서버(buserver.mcv.kr) 공식 위키
+site_url: https://example.github.io/biyu-wiki/
+
 theme:
   name: material
   language: ko
+  font:
+    text: Pretendard
+    code: JetBrains Mono
+  icon:
+    logo: material/sword-cross
   palette:
-    - scheme: default
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: deep purple
+      accent: amber
       toggle:
-        icon: material/brightness-7
-        name: 다크 모드로 전환
-    - scheme: slate
-      toggle:
-        icon: material/brightness-4
+        icon: material/weather-sunny
         name: 라이트 모드로 전환
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: amber
+      toggle:
+        icon: material/weather-night
+        name: 다크 모드로 전환
   features:
+    - navigation.instant
+    - navigation.tracking
     - navigation.tabs
+    - navigation.tabs.sticky
     - navigation.sections
+    - navigation.top
+    - navigation.footer
     - search.suggest
     - search.highlight
+    - content.tabs.link
+    - content.code.copy
+
+extra_css:
+  - stylesheets/extra.css
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.keys
+  - pymdownx.mark
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
 
 plugins:
-  - search
+  - search:
+      lang:
+        - ko
+        - en
+
+extra:
+  social:
+    - icon: fontawesome/brands/discord
+      link: https://discord.gg/rEmqJ8Kqv9
+      name: 비유서버 공식 디스코드
+    - icon: material/chat
+      link: https://open.kakao.com/o/gWyIaogb
+      name: 비유서버 오픈채팅방
+    - icon: material/thumb-up
+      link: https://minelist.kr/servers/14665-buserver.mcv.kr
+      name: 마인리스트 추천
 
 nav:
   - 홈: index.md
+  - 시작 가이드:
+      - 뉴비 필독 가이드: guide/newbie.md
+      - 기초 시스템 · 스폰 · 섬: guide/basics.md
+      - 서버 규칙 및 제재: guide/rules.md
+      - 자주 묻는 질문 (FAQ): guide/faq.md
+  - 성장 & 스킬:
+      - 레벨별 성장 로드맵: growth/roadmap.md
+      - 마스터리 스킬 (6직업): growth/mastery.md
+      - 전투 공식 · 마법 부여 · 펫: growth/mechanics.md
+  - 장비 & 아이템:
+      - 전설의 무기: equipment/legendary.md
+      - 신화 무기 · 일반 장비: equipment/weapons.md
+      - 젬스톤 도감: equipment/gemstone.md
+      - 부적 · 수정핵 · 유니크: equipment/items.md
+  - 전투 콘텐츠:
+      - 극한의 나락 (1~30층): combat/limithell.md
+      - 던전 가이드: combat/dungeon.md
+      - 레이드 & 보스 토벌전: combat/raid.md
+      - 메인 퀘스트 목록: combat/quests.md
+  - 생활 & 경제:
+      - 채광 · 농사 · 낚시 · 마법 양조: economy/life.md
+      - 재화 · 경매장 · 수리 · 추천: economy/market.md
