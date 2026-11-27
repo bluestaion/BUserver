@@ -29,7 +29,7 @@ hide:
 
     [:octicons-arrow-right-24: 뉴비 가이드](guide/newbie.md) · [규칙](guide/rules.md) · [FAQ](guide/faq.md)
 
--   :material-sparkles:{ .lg .middle } **스킬 & 성장**
+-   :material-auto-fix:{ .lg .middle } **스킬 & 성장**
 
     ---
 
