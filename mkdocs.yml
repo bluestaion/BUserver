@@ -26,17 +26,19 @@ theme:
         icon: material/weather-night
         name: 다크 모드로 전환
   features:
-    - header.autohide
     - navigation.instant
+    - navigation.instant.progress
     - navigation.tracking
     - navigation.tabs
     - navigation.tabs.sticky
     - navigation.sections
+    - navigation.path
     - navigation.top
     - navigation.footer
     - toc.follow
     - search.suggest
     - search.highlight
+    - search.share
     - content.tabs.link
     - content.code.copy
 

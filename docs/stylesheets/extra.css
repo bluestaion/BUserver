@@ -27,6 +27,78 @@
   padding: 2px;
 }
 
+/* Always show site name in header & make it a clickable home link */
+.md-header__title {
+  cursor: pointer;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.md-header__title .md-header__topic:first-child {
+  transition: opacity 0.16s ease;
+}
+
+.md-header__title:hover .md-header__topic:first-child {
+  opacity: 0.82;
+}
+
+.md-header__title[data-md-state="active"] .md-header__topic:first-child {
+  opacity: 1 !important;
+  transform: none !important;
+  pointer-events: auto !important;
+}
+
+.md-header__title[data-md-state="active"] .md-header__topic + .md-header__topic {
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+/* Click-to-copy inline commands & server IP */
+.md-typeset code.bu-copyable {
+  cursor: pointer;
+  border-bottom: 1px dashed rgba(0, 149, 255, 0.55);
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.md-typeset code.bu-copyable:hover {
+  background-color: rgba(0, 149, 255, 0.16);
+  border-bottom-color: var(--bu-blue);
+}
+
+.md-typeset code.bu-copyable:active {
+  background-color: rgba(0, 149, 255, 0.28);
+}
+
+/* Floating Toast Notification */
+.bu-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 1.6rem;
+  transform: translate(-50%, 16px);
+  z-index: 9999;
+  padding: 0.58rem 1.05rem;
+  border-radius: 999px;
+  background: rgba(11, 37, 69, 0.94);
+  color: #f8fafc;
+  border: 1px solid rgba(56, 189, 248, 0.55);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.32);
+  font-size: 0.8rem;
+  font-weight: 600;
+  white-space: nowrap;
+  max-width: calc(100vw - 2rem);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.bu-toast.is-show {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
 /* Hero Banner on Home Page */
 .bu-hero {
   position: relative;
@@ -260,6 +332,10 @@
    Mobile Responsive Optimization (<= 768px)
    ========================================================= */
 @media screen and (max-width: 768px) {
+  .md-header__title {
+    font-size: 0.85rem;
+  }
+
   /* Comfortable mobile reading spacing */
   .md-content__inner {
     margin: 0 0.65rem 1.2rem;
@@ -437,6 +513,11 @@
   /* Touch-friendly back-to-top button */
   .md-top {
     padding: 0.45rem 0.9rem;
+    font-size: 0.76rem;
+  }
+
+  .bu-toast {
+    bottom: 1.2rem;
     font-size: 0.76rem;
   }
 }
