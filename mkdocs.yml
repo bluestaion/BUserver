@@ -26,6 +26,7 @@ theme:
         icon: material/weather-night
         name: 다크 모드로 전환
   features:
+    - header.autohide
     - navigation.instant
     - navigation.tracking
     - navigation.tabs
@@ -33,6 +34,7 @@ theme:
     - navigation.sections
     - navigation.top
     - navigation.footer
+    - toc.follow
     - search.suggest
     - search.highlight
     - content.tabs.link
@@ -40,6 +42,9 @@ theme:
 
 extra_css:
   - stylesheets/extra.css
+
+extra_javascript:
+  - javascripts/mobile.js
 
 markdown_extensions:
   - admonition
@@ -69,6 +74,9 @@ extra:
     - icon: material/chat
       link: https://open.kakao.com/o/gWyIaogb
       name: 비유서버 오픈채팅방
+    - icon: material/coffee
+      link: https://cafe.naver.com/mcbusv
+      name: 비유서버 공식 카페
     - icon: material/thumb-up
       link: https://minelist.kr/servers/14665-buserver.mcv.kr
       name: 마인리스트 추천
@@ -82,7 +90,8 @@ nav:
       - 자주 묻는 질문 (FAQ): guide/faq.md
   - 스킬 & 성장:
       - 마스터리 스킬: growth/mastery.md
-      - 마법 부여 · 펫: growth/mechanics.md
+      - 성장 시스템: growth/progression.md
+      - 마법 부여 · 치유 물약 · 펫: growth/mechanics.md
   - 장비 & 아이템:
       - 전설의 무기: equipment/legendary.md
       - 신화 무기: equipment/mythic.md
@@ -93,7 +102,8 @@ nav:
   - 전투 콘텐츠:
       - 극한의 나락: combat/limithell.md
       - 던전 & 시련: combat/dungeon.md
-      - 레이드 & 보스 토벌전: combat/raid.md
+      - 레이드 · 얼티밋 보스 · 토벌전: combat/raid.md
+      - 점프 타워 · 챌린지 · 결투: combat/etc.md
   - 생활 & 경제:
       - 생활 콘텐츠: economy/life.md
-      - 재화 · 경매장 · 수리 · 추천: economy/market.md
+      - 재화 · 방랑상인 · 경매장 · 후원: economy/market.md
