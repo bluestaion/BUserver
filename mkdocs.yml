@@ -92,7 +92,7 @@ nav:
       - 유니크 아이템: equipment/unique.md
   - 전투 콘텐츠:
       - 극한의 나락: combat/limithell.md
-      - 던전: combat/dungeon.md
+      - 던전 & 시련: combat/dungeon.md
       - 레이드 & 보스 토벌전: combat/raid.md
   - 생활 & 경제:
       - 생활 콘텐츠: economy/life.md

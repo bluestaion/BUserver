@@ -49,9 +49,9 @@ hide:
 
     ---
 
-    극한의 나락, 던전, 레이드와 보스 토벌전 안내입니다.
+    극한의 나락, 던전 & 시련, 레이드와 보스 토벌전 안내입니다.
 
-    [:octicons-arrow-right-24: 극한의 나락](combat/limithell.md) · [던전](combat/dungeon.md) · [레이드](combat/raid.md)
+    [:octicons-arrow-right-24: 극한의 나락](combat/limithell.md) · [던전 & 시련](combat/dungeon.md) · [레이드](combat/raid.md)
 
 -   :material-sprout:{ .lg .middle } **생활 & 경제**
 
