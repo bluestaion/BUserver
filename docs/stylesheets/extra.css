@@ -34,23 +34,26 @@
   -webkit-tap-highlight-color: transparent;
 }
 
-.md-header__title .md-header__topic:first-child {
+.md-header__title .md-header__ellipsis {
   transition: opacity 0.16s ease;
 }
 
-.md-header__title:hover .md-header__topic:first-child {
+.md-header__title:hover .md-header__ellipsis {
   opacity: 0.82;
 }
 
+.md-header__title .md-header__topic:first-child,
+.md-header__title--active .md-header__topic:first-child,
 .md-header__title[data-md-state="active"] .md-header__topic:first-child {
   opacity: 1 !important;
   transform: none !important;
   pointer-events: auto !important;
+  z-index: 1 !important;
 }
 
-.md-header__title[data-md-state="active"] .md-header__topic + .md-header__topic {
-  opacity: 0 !important;
-  pointer-events: none !important;
+.md-header__title .md-header__topic + .md-header__topic,
+.md-header__title [data-md-component="header-topic"] {
+  display: none !important;
 }
 
 /* Click-to-copy inline commands & server IP */
