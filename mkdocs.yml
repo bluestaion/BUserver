@@ -92,6 +92,7 @@ nav:
       - 자주 묻는 질문 (FAQ): guide/faq.md
   - 스킬 & 성장:
       - 마스터리 스킬: growth/mastery.md
+      - 모험가 스텟: growth/stats.md
       - 성장 시스템: growth/progression.md
       - 마법 부여 · 치유 물약 · 펫: growth/mechanics.md
   - 장비 & 아이템:
@@ -104,7 +105,8 @@ nav:
   - 전투 콘텐츠:
       - 극한의 나락: combat/limithell.md
       - 던전 & 시련: combat/dungeon.md
-      - 레이드 · 얼티밋 보스 · 토벌전: combat/raid.md
+      - 레이드 · 얼티밋 보스: combat/raid.md
+      - 보스 토벌전: combat/subjugation.md
       - 점프 타워 · 결투: combat/etc.md
   - 생활 & 경제:
       - 생활 콘텐츠: economy/life.md

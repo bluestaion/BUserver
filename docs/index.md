@@ -14,7 +14,7 @@ hide:
         <span>buserver.mcv.kr</span>
         <span class="bu-ip-hint">복사</span>
       </button>
-      <span class="bu-ver-chip">Java 1.20.4 ~ 1.21.4 (1.20.4 권장)</span>
+      <span class="bu-ver-chip">Java 1.20.4 ~ 1.21.10 (1.20.4 권장)</span>
       <span class="bu-ver-chip">전 월드 인벤세이브</span>
     </div>
   </div>
@@ -39,7 +39,7 @@ hide:
 
     6개 직업 마스터리 스킬, 모험가 스텟, 장비 성장, 반물질 강화, 잠재력, 마법 부여와 펫 안내입니다.
 
-    [마스터리 스킬](growth/mastery.md) [성장 시스템](growth/progression.md) [마법 부여 · 펫](growth/mechanics.md)
+    [마스터리 스킬](growth/mastery.md) [모험가 스텟](growth/stats.md) [성장 시스템](growth/progression.md) [마법 부여 · 펫](growth/mechanics.md)
     { .bu-card-links }
 
 -   :material-sword:{ .lg .middle } **장비 & 아이템**
@@ -48,16 +48,16 @@ hide:
 
     전설의 무기, 신화 무기, 보스 장비, 젬스톤, 부적, 유니크 아이템 도감입니다.
 
-    [전설의 무기](equipment/legendary.md) [신화 무기](equipment/mythic.md) [보스 장비](equipment/boss.md) [젬스톤](equipment/gemstone.md) [부적](equipment/talisman.md) [유니크](equipment/unique.md)
+    [전설의 무기](equipment/legendary.md) [신화 무기](equipment/mythic.md) [보스 장비](equipment/boss.md) [젬스톤](equipment/gemstone.md) [부적](equipment/talisman.md) [유니크 아이템](equipment/unique.md)
     { .bu-card-links }
 
 -   :material-fire:{ .lg .middle } **전투 콘텐츠**
 
     ---
 
-    극한의 나락, 던전 & 시련, 레이드, 얼티밋 보스, 토벌전, 점프 타워와 결투 안내입니다.
+    극한의 나락, 던전 & 시련, 레이드, 얼티밋 보스, 보스 토벌전, 점프 타워와 결투 안내입니다.
 
-    [극한의 나락](combat/limithell.md) [던전 & 시련](combat/dungeon.md) [레이드 · 보스](combat/raid.md) [점프 타워 · 결투](combat/etc.md)
+    [극한의 나락](combat/limithell.md) [던전 & 시련](combat/dungeon.md) [레이드 · 얼티밋 보스](combat/raid.md) [보스 토벌전](combat/subjugation.md) [점프 타워 · 결투](combat/etc.md)
     { .bu-card-links }
 
 -   :material-sprout:{ .lg .middle } **생활 & 경제**
